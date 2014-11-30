@@ -1,5 +1,6 @@
-Here are the steps to create a personal webpage on github,
-Remember that Your Portfolio or game must been on a public page, and Github is free to use !!!
+## Steps to Creating a Website with Github
+
+_Remember that Your Portfolio or game must been on a public page, and Github is free to use !!!_
 
 1. Head over to github, and create a new repository name is username.github.io
 2. Clone the Repository 
