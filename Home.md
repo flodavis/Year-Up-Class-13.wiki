@@ -1,4 +1,4 @@
-## Welcome to the Year Up Class 13 Wiki 
+# Welcome to the Year Up Class 13 Wiki 
 All of our lessons, homework and references will be stored here. 
 
 ### Free JavaScript Books 
@@ -6,6 +6,5 @@ All of our lessons, homework and references will be stored here.
 ### Free learning resources JavaScript
 + <http://teamtreehouse.com/>
 + <http://codeacademy.com/>
-
 ### Learning Canvas
 + <http://www.html5canvastutorials.com/>
