@@ -1,7 +1,6 @@
 ### Introduction
   1. [Lecture: what is programming?](https://docs.google.com/presentation/d/13VPTCAcQE-KqKOuCSLGlPwM_hUc24BIfHWQiEc3724U/edit?usp=sharing)
-  2. Sign up for [class on edulynk](edulynk.com/class/149475).
-  3. JavaScript demos:
+  2. JavaScript demos:
   	- [Hamster Dance Revolution](http://ie.microsoft.com/testdrive/mobile/Performance/HamsterDanceRevolution/Default.html)
   	- [Fish GL](http://www.fishgl.com/)
   	- [Levitation](http://ie.microsoft.com/testdrive/Performance/Levitation/)
