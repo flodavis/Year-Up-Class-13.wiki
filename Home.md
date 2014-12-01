@@ -1,10 +1,10 @@
 ##Welcome to the Year Up Class 13 Wiki 
 All of our lessons, homework and references will be stored here. 
 
-Resources: [Discussion Group](https://groups.google.com/forum/?hl=en#!forum/yearupclass13)
-Text Editor: [Sublime Text](http://www.sublimetext.com/2) 
+**Resources:** [Discussion Group](https://groups.google.com/forum/?hl=en#!forum/yearupclass13)
+**Text Editor:** [Sublime Text](http://www.sublimetext.com/2) 
 
-My Github Site
+**Github Site Professor:**
 [Flo Davis Github Web Site](http://flodavis.github.io/)
 
 ###Free JavaScript Books 
