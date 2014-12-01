@@ -2,6 +2,7 @@
 All of our lessons, homework and references will be stored here. 
 
 Resources: [Discussion Group](https://groups.google.com/forum/?hl=en#!forum/yearupclass13)
+Text Editor: [Sublime Text](http://www.sublimetext.com/2) 
 
 ###Free JavaScript Books 
   <http://jsbooks.revolunet.com/> 
