@@ -1,5 +1,10 @@
 ##Welcome to the Year Up Class 13 Wiki 
+
+***
+
 All of our lessons, homework and references will be stored here. 
+
+Resources: [Discussion Group](https://groups.google.com/forum/?hl=en#!forum/yearupclass13)
 
 ###Free JavaScript Books 
   <http://jsbooks.revolunet.com/> 
