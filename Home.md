@@ -11,9 +11,12 @@ All of our lessons, homework and references will be stored here.
 ###Free JavaScript Books 
   <http://jsbooks.revolunet.com/> 
 ###Free learning resources JavaScript
-  <http://teamtreehouse.com/>  
+[Team Treehouse](http://teamtreehouse.com/) 
+ 
+[Mozilla JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) 
 
-  <http://codeacademy.com/>
+[Code Academy]<http://codeacademy.com/>
+
 ###Learning Canvas
  <http://www.html5canvastutorials.com/>
 
