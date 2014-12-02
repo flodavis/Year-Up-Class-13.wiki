@@ -15,7 +15,7 @@ All of our lessons, homework and references will be stored here.
  
 [Mozilla JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide) 
 
-[Code Academy]<http://codeacademy.com/>
+[Code Academy](http://codeacademy.com/)
 
 ###Learning Canvas
  <http://www.html5canvastutorials.com/>
