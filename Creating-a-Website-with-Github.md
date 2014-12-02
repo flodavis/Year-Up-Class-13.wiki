@@ -2,6 +2,8 @@
 
 _Remember that Your Portfolio or game must been on a public page, and Github is free to use !!!_
 
+**Additional Github Help:** [Github Cheatsheet](https://github.com/sourceful/github-cheat-sheet#gitio)
+
 1. Head over to github, and create a new repository name is username.github.io
 2. Clone the Repository 
 
