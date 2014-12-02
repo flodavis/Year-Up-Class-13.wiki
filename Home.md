@@ -17,4 +17,4 @@ All of our lessons, homework and references will be stored here.
 ###Learning Canvas
  <http://www.html5canvastutorials.com/>
 
-[Mozilla Docs](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
+[Canvas Mozilla Docs](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial)
