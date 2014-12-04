@@ -8,6 +8,8 @@ All of our lessons, homework and references will be stored here.
 **Github Site Professor:**
 [Flo Davis Github Web Site](http://flodavis.github.io/)
 
+**Another Place to Save Work** SN: we ran into quite a few github hiccups, until we all get github running smoothly there is also another great place that you can save your work [CODEPEN.IO](http://codepen.io/)
+
 ###Free JavaScript Books 
   <http://jsbooks.revolunet.com/> 
 ###Free learning resources JavaScript
