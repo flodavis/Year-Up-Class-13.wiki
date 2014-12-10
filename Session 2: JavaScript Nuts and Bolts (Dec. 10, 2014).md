@@ -1,13 +1,14 @@
 [JS Nuts and Bolts Lecture](https://docs.google.com/presentation/d/1BA11B2dPVRPjU0y3ElwanqusM1fxYBWiLwS98dp9rLc/edit)
 
-**CLASS DEMO**
+**CLASS DEMO/HELP**
+
 [w3schools if ...else ](http://www.w3schools.com/js/js_if_else.asp)
 
 [Mozilla If ...else... help](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
 
 **CLASSWORK/HW**
 
-_Add the answers to these problems to your codepen io, or github account then submit them to Google Forms_
+_Add the answers to these problems to your codepen io, or github account then submit them to Google Forms !!important don't be afraid to help each other in the forum and also to look online for help_
 
 **Question 1:** Number and Strings Comparisions [Name that Variable!!!](http://jsfiddle.net/fpdavis86/jcyaxqaL/)
 
