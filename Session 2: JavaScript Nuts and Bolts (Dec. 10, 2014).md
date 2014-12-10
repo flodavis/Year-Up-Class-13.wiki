@@ -6,7 +6,8 @@
 
 **Question 1:** Number and Strings Comparisions [Name that Variable!!!](http://jsfiddle.net/fpdavis86/jcyaxqaL/)
 
-**Question 2:** Write a prompt that checks the users age, if you enter a number higher than 30 alert, "that they are too old",
+**Question 2:** [Fix this number](http://jsfiddle.net/sethmcl/pfLvv/)
+
+**Question 3:** Write a prompt that checks the users age, if you enter a number higher than 30 alert, "that they are too old",
 if they are less than "18 say that they are too young", if they are 18-25 alert that "they are just right." 
 
-**Question 3:** [Fix this number](http://jsfiddle.net/sethmcl/pfLvv/)
