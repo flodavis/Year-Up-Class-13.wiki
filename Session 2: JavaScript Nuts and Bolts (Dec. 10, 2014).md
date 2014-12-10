@@ -8,6 +8,8 @@
 
 **Question 2:** [Fix this number](http://jsfiddle.net/sethmcl/pfLvv/)
 
-**Question 3:** Write a prompt that checks the users age, if you enter a number higher than 30 alert, "that they are too old",
+**Question 3** [Get rid of the Undefined](http://jsfiddle.net/fpdavis86/gy7weqs2/)
+
+**Question 4:** Write a prompt that checks the users age, if you enter a number higher than 30 alert, "that they are too old",
 if they are less than "18 say that they are too young", if they are 18-25 alert that "they are just right." 
 
