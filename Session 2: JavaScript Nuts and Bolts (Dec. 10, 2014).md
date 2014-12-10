@@ -1,6 +1,9 @@
 [JS Nuts and Bolts Lecture](https://docs.google.com/presentation/d/1BA11B2dPVRPjU0y3ElwanqusM1fxYBWiLwS98dp9rLc/edit)
 
 **CLASS DEMO**
+[w3schools if ...else ](http://www.w3schools.com/js/js_if_else.asp)
+
+[Mozilla If ...else... help](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/if...else)
 
 **CLASSWORK/HW**
 
