@@ -10,6 +10,8 @@
 
 _Add the answers to these problems to your codepen io, or github account then submit them to Google Forms !!important don't be afraid to help each other in the forum and also to look online for help_
 
+[Turn in classwork/homework here (Google Form)](http://goo.gl/forms/w6wlwexzb6)
+
 **Question 1:** Number and Strings Comparisions [Name that Variable!!!](http://jsfiddle.net/fpdavis86/jcyaxqaL/)
 
 **Question 2:** [Fix this number](http://jsfiddle.net/sethmcl/pfLvv/)
