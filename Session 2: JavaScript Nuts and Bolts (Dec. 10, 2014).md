@@ -7,6 +7,8 @@
 
 **CLASSWORK/HW**
 
+_Add the answers to these problems to your codepen io, or github account then submit them to Google Forms_
+
 **Question 1:** Number and Strings Comparisions [Name that Variable!!!](http://jsfiddle.net/fpdavis86/jcyaxqaL/)
 
 **Question 2:** [Fix this number](http://jsfiddle.net/sethmcl/pfLvv/)
