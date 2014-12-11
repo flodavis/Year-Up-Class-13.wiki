@@ -1,8 +1,8 @@
 ## Lecture Slides
 
-**Introduction** [Introducing Canvas](http://www.slideshare.net/sethmcl/hello-canvas)
+**Introduction:** [Introducing Canvas](http://www.slideshare.net/sethmcl/hello-canvas)
 
-**Animation** [Animation with Canvas](http://www.slideshare.net/sethmcl/get-moving-with-html5-canvas)
+**Animation:** [Animation with Canvas](http://www.slideshare.net/sethmcl/get-moving-with-html5-canvas)
 
 ## Canvas Examples
 
