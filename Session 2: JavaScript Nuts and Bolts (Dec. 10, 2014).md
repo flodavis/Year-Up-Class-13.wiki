@@ -1,7 +1,5 @@
 [JS Nuts and Bolts Lecture](https://docs.google.com/presentation/d/1BA11B2dPVRPjU0y3ElwanqusM1fxYBWiLwS98dp9rLc/edit)
 
-[What's Your Type Article](http://i2p.sethmcl.com/chapter-2/)
-
 [Communicate with Your Computer Video Lecture](https://www.youtube.com/watch?v=Ps03yn2XlUw&feature=youtu.be)
 
 [What's your Type Video Lecture](https://www.youtube.com/watch?v=7q92_Ja8GuY&feature=youtu.be)
