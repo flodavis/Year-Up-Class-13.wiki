@@ -4,6 +4,8 @@
 
 [What's your Type Lecture](https://drive.google.com/file/d/0B5pgtKxksswAU2RZOVpVMUF2eWM/view?usp=sharing)
 
+[What's Your Type Article](http://i2p.sethmcl.com/chapter-2/)
+
 ## Additional Help
 
 **Read Chapter 7,  Learning to Program**
