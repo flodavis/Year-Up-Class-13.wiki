@@ -15,3 +15,4 @@
 [HTML5 Canvas Tutorials](http://www.html5canvastutorials.com/)
 
 ## Classwork/HW
+Draw this image 
