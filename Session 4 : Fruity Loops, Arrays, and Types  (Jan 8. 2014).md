@@ -26,3 +26,10 @@
 (Loops in JavaScript)[http://www.codecademy.com/courses/loops/0/1] 
 
 ## Classwork/HW
+
+1. Print all the numbers from 10 - 20 using a for loop
+2. Use a for loop to print all the numbers counting down from  ie 10 - 9 -8 ... 
+3. Use a while loop to print each letter of your number // For example, if your name is Patricia, the output should
+// be: P-a-t-r-i-c-i-a
+4. Return the last item in the array list 
+var list = ['maine', 'michigan', 'texas', 'florida']; // It should print Florida
