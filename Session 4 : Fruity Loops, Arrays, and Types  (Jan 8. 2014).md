@@ -35,4 +35,4 @@
 var list = ['maine', 'michigan', 'texas', 'florida']; // It should print Florida
 5. Create an array containing the numbers 0 - 10 print the number of items in the array, not full array. 
 6. Sort the array list using the **sort function** var list = ['Bob', 'Nancy', 'Zedd', 'Adam'];
-7. Extra Credit finishing problems 8 - 13, on Year Up chrome extension 
+7. **Extra Credit** finishing problems 8 - 13, on Year Up chrome extension 
