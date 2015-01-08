@@ -1,6 +1,10 @@
 ## Lecture
 
-[Lecture Slides 1  Loops](https://docs.google.com/presentation/d/1mt23bXmewRXbJfw_9kjyR0KvTBPHLaB6a3Fk_6FWy8g/)
+[Lecture Slides 4  Loops1](https://docs.google.com/presentation/d/1mt23bXmewRXbJfw_9kjyR0KvTBPHLaB6a3Fk_6FWy8g/)
+
+[Lecture 4 Slides Loops Continued](https://drive.google.com/file/d/0B5pgtKxksswAeC1teHNMLVF4bjQ/view)
+
+[Lecture 4 Slides Arrays](https://drive.google.com/file/d/0B5pgtKxksswAMERubHNqdkpjV3M/view)
 
 [What's Your Type Article](http://i2p.sethmcl.com/chapter-2/)
 
