@@ -4,7 +4,7 @@
 
 [What's Your Type Article](http://i2p.sethmcl.com/chapter-2/)
 
-### YearUp Chrome Extension
+### Lab | YearUp Chrome Extension
 
 1. Go to https://chrome.google.com/webstore/detail/yearup-intro-to-programmi/fiphjodlbpkfpcaeggjbndcacgdoecch?hl=en-US
 
