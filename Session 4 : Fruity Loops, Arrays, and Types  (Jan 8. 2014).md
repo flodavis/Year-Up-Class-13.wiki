@@ -25,6 +25,8 @@
 **Do Codeacademy Loops in JavaScript**
 (Loops in JavaScript)[http://www.codecademy.com/courses/loops/0/1] 
 
+[w3 Schools Array Methods](http://www.w3schools.com/js/js_array_methods.asp)
+
 ## Classwork/HW
 
 1. Print all the numbers from 10 - 20 using a **for loop**
