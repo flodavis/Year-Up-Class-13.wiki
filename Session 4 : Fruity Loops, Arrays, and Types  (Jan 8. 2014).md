@@ -35,6 +35,8 @@
 
 ## Classwork/HW
 
+[Turn in HW Here ](http://goo.gl/forms/Eyxn39E01R)
+
 1. Print all the numbers from 10 - 20 using a **for loop**
 
 2. Use a **for loop** to print all the numbers counting down from  ie 10 - 9 -8 ... 
