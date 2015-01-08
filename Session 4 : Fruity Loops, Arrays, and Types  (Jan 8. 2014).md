@@ -25,6 +25,8 @@
 **Do Codeacademy Loops in JavaScript**
 (Loops in JavaScript)[http://www.codecademy.com/courses/loops/0/1] 
 
+[Mozilla Array Reference](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) 
+
 [w3 Schools Array Methods](http://www.w3schools.com/js/js_array_methods.asp)
 
 ## Classwork/HW
