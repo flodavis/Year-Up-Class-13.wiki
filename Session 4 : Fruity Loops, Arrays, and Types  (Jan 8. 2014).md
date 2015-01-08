@@ -37,4 +37,5 @@
 var list = ['maine', 'michigan', 'texas', 'florida']; // It should print Florida
 5. Create an array containing the numbers 0 - 10 print the number of items in the array, not full array. 
 6. Sort the array list using the **sort function** var list = ['Bob', 'Nancy', 'Zedd', 'Adam'];
-7. **Extra Credit** finishing problems 8 - 13, on Year Up chrome extension 
+7. **Extra Credit1 ** Join 2 arrays together using the **concat method ** var fruits = ['apples', 'oranges', 'bananas','pears']; var vegetables = ['broccoli', 'celeray', 'potatoes', 'corn']; Join Fruit and veggy array together and place it in a variable called Vegetal !!!  
+8. **Extra Credit2** Remove the Duplicates in the Names Array using the **splice() method** var names = ['Seth', 'Richard', 'Seth', 'Pierre', 'Sara', 'Mary', 'Sara'];// should print ['Seth', 'Richard', 'Pierre', 'Sara', 'Mary']; 
