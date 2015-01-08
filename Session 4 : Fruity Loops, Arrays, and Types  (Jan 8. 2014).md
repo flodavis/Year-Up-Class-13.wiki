@@ -22,4 +22,7 @@
 
 **Read Chapter 7,  Learning to Program**
 
+**Do Codeacademy Loops in JavaScript**
+(Loops in JavaScript)[http://www.codecademy.com/courses/loops/0/1] 
+
 ## Classwork/HW
