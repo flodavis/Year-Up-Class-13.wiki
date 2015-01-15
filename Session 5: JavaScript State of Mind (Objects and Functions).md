@@ -4,11 +4,13 @@
 
 [Simple Canvas Animation Example](http://codepen.io/sethmcl/pen/LDgzE)
 
-Functions Examples
+Live Coding Examples, so have your console and Sublime Open 
 
-Object Examples
+Functions Examples - 3 Ways to invoke functions, expressions, declarations, anonymous functions, and self invoking anonymous functions
 
-What the hell is "this" ? Examples ... lol 
+Object Examples - Create objects with new, empty objects, full objects, inserting values, overriding values.
+
+What the hell is "this" ? Examples ... lol  -- Really though, what the hell is this??? 
 
 ##Lab Animate Your Name Code Academy 
 [Animate your name](http://www.codecademy.com/en/goals/animate-your-name)
