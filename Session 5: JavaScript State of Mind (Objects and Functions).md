@@ -4,6 +4,12 @@
 
 [Simple Canvas Animation Example](http://codepen.io/sethmcl/pen/LDgzE)
 
+Functions Examples
+
+Object Examples
+
+What the hell is "this" ? Examples ... lol 
+
 ##Lab Animate Your Name Code Academy 
 [Animate your name](http://www.codecademy.com/en/goals/animate-your-name)
 
