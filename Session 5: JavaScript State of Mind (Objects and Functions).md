@@ -4,7 +4,7 @@
 
 [Simple Canvas Animation Example](http://codepen.io/sethmcl/pen/LDgzE)
 
-Live Coding Examples, so have your console and Sublime Open 
+**Live Coding Examples, so have your console and Sublime Open** 
 
 Functions Examples - 3 Ways to invoke functions, expressions, declarations, anonymous functions, and self invoking anonymous functions
 
