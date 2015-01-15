@@ -9,3 +9,8 @@
 
 1. Put the smiley face you created in Canvas in an Object. 
 2. Animate your smiley face 
+
+##Additional Resources 
+[Working with Objects - Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects)
+
+[JavaScript Objects in Detail](http://javascriptissexy.com/javascript-objects-in-detail/)
