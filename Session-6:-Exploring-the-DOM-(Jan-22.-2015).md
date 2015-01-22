@@ -7,3 +7,7 @@
 ## Lab 
 1. Animate your smiley face using DOM Events or Canvas
 2. Create image gallery 
+
+## Resources 
+
+[Trigger CSS3 Animations with JavaScript](http://youtu.be/hA-fYOlLXPQ)
