@@ -8,6 +8,9 @@
 1. Animate your smiley face using DOM Events or Canvas
 2. Create image gallery 
 
+## Classwork/HW
+[classwork-or-hw](http://goo.gl/forms/L9xtXrkbcf)
+
 ## Resources 
 
 [Trigger CSS3 Animations with JavaScript](http://youtu.be/hA-fYOlLXPQ)
